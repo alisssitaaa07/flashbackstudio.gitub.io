@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashbacks Studio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+    @font-face {
+      font-family: "Broadway";
+      src: local("Broadway"), url("https://fonts.cdnfonts.com/s/19151/Broadway.woff") format("woff");
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #fceff1; /* Fondo rosado vintage */
+      color: #5a3c3c;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #e5b9b5; /* Rosa suave */
+      text-align: center;
+      padding: 2rem 1rem;
+      border-bottom: 5px solid #c58a8a;
+    }
+
+    header img {
+      max-width: 320px;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-family: 'Broadway', sans-serif;
+      font-size: 3rem;
+      margin: 0;
+      color: #4a2c2a;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background: #d9a6a1;
+      text-align: center;
+      padding: 0.7rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #4a2c2a;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    h2 {
+      font-family: 'Broadway', sans-serif;
+      color: #4a2c2a;
+      border-bottom: 2px solid #e5b9b5;
+      padding-bottom: 5px;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: #3a2a2a;
+    }
+
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .paquete {
+      background: #fff;
+      border: 2px solid #e5b9b5;
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .paquete h3 {
+      color: #c58a8a;
+      font-family: 'Broadway', sans-serif;
+      margin-top: 0;
+    }
+
+    /* 📸 Galería */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 2rem;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      border: 3px solid #e5b9b5;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    .instagram {
+      text-align: center;
+      background: #e5b9b5;
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin: 2rem auto;
+      width: fit-content;
+    }
+
+    .instagram a {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #4a2c2a;
+      text-decoration: none;
+    }
+
+    .instagram a:hover {
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      background: #c58a8a;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- 🔻 AQUÍ VA LA IMAGEN DEL LOGO -->
+    <img src="logologoflash.jpg" alt="Flashbacks Studio Logo">
+    <h1>Flashbacks Studio</h1>
+    <p>Convertimos lo cotidiano en inolvidable</p>
+  </header>
+
+  <nav>
+    <a href="#quienes">¿Quiénes somos?</a>
+    <a href="#mision">Misión</a>
+    <a href="#vision">Visión</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="quienes">
+    <h2>¿Quiénes somos?</h2>
+    <p>Nosotros somos <b>Flashback Studio</b>  y creemos que los recuerdos más valiosos se encuentran en los momentos simples de la vida cotidiana, nosotros no buscamos poses forzadas, buscamos sonrisas reales, miradas espontáneas y detalles que muchas veces pasan desapercibidos, pero que tienen un enorme valor. Con nosotros, cada sesión se convierte en una experiencia cercana, creativa y llena de esencia.</p>
+  </section>
+
+
+
+ <section id="mision">
+    <h2>Misión</h2>
+    <p>Transformar cada instante en una obra visual que hable por sí sola. Creamos experiencias fotográficas y audiovisuales que nacen desde el corazón, combinando sensibilidad, creatividad y profesionalismo. Nuestro propósito es contar historias con luz, color y emoción, para que cada cliente se lleve más que un recuerdo, se lleve una parte de su historia hecha arte</p>
+  </section>
+
+
+
+
+  <section id="vision">
+    <h2>Visión</h2>
+    <p>Ser el referente en fotografía cotidiana que transforma momentos efímeros en recuerdos eternos...</p>
+  </section>
+
+  <section id="catalogo">
+  <h2>Catálogo</h2>
+
+  <!-- 🔻 Paquetes Básicos -->
+  <h3>Paquetes Flash Básicos</h3>
+  <div class="catalogo">
+    <div class="paquete">
+      <h3>Flash One - $5</h3>
+      <p>Sesión de 40 minutos, 4 fotos y lugar de preferencia del cliente, con edición profesional de luz o colores. Entrega digital en 3 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Two - $15</h3>
+      <p>Sesión de 1 hora en algún lugar turístico o inauguración con 8 fotos y cambios de escenarios. Edición profesional de texturas o efectos (luz, piel, objetos, etc). Entrega digital en 2-3 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Three - $20</h3>
+      <p>Sesión de 2 horas en estudio profesional con 15 fotos, asesoría de poses/modelaje, cambios de vestimenta y edición corporal/visual. Entrega digital en 3 días.</p>
+    </div>
+  </div>
+
+  <!-- 🔻 Paquetes Personales -->
+  <h3>Paquetes Flash Box Personales</h3>
+  <div class="catalogo">
+    <div class="paquete">
+      <h3>Flash Back Freestyle - $40</h3>
+      <p>Sesión de 2h 30m con 2 locaciones libres, 4 cambios de vestimenta y 20 fotos editadas con retoques minimalistas. Incluye video con música y transiciones profesionales. Entrega digital en 4 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Memories - $55</h3>
+      <p>Sesión de 3 horas con 30 fotos de recuerdos personales (locaciones, objetos o fotos familiares). Cambios de vestimenta cada 4 fotos. Incluye moodboard previo. Entrega digital en 5 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Pro - $120</h3>
+      <p>Sesión de 4 horas con 3 locaciones al gusto del cliente y 50 fotos editadas profesionalmente (incluye 10 fotos verticales reflectantes). Asesoría de poses, maquillaje y peinado. Entrega digital en 5-8 días.</p>
+    </div>
+  </div>
+
+  <!-- 🔻 Paquetes Premium -->
+  <h3>Paquetes Flash Premium</h3>
+  <div class="catalogo">
+    <div class="paquete">
+      <h3>Flash Ejecutivo - $180</h3>
+      <p>Sesión de 1 hora en estudio con 35 fotos editadas con retoques elegantes. Incluye trajes, maquillaje y peinados adecuados. Entrega digital en 2 días y formato físico Forex en 6 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Ejecutivo Plus - $190</h3>
+      <p>Sesión de 2 horas en locación formal/elegante con 45 fotos. Incluye 4 cambios de vestimenta, maquillaje profesional (hasta 2 cambios). Entrega digital en 3 días y fotografías físicas en 8 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Back Premium - $200</h3>
+      <p>Sesión audiovisual de 3 horas estilo libre con 55 fotos y 8 videos en alta resolución. Documentación del cliente/familia en locación al gusto. Edición nostálgica. Entrega digital en 5-10 días.</p>
+    </div>
+  </div>
+
+  <!-- 🔻 Flash Back Élite -->
+  <h3>Flash Back Elit Remember</h3>
+  <div class="catalogo">
+    <div class="paquete">
+      <h3>Flash Free Life - $560</h3>
+      <p>Cobertura de 4 horas para cualquier evento con 100 fotos editadas y 4 videos de 10 min. Incluye collage con dedicatoria. Entrega digital y física en 10 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Conmemoration - $300</h3>
+      <p>Sesión de 3 horas con locación al gusto, 60 fotos editadas, 4 escenarios, asesoría de modelaje y maquillaje opcional. Incluye video de 4 minutos. Entrega digital en 2 días.</p>
+    </div>
+    <div class="paquete">
+      <h3>Flash Celebrity - $700</h3>
+      <p>Cobertura de 10 horas para cualquier evento. Incluye 240 fotos editadas, videos/cortometrajes, equipo de trabajo y reservación previa. Entrega de libro de recuerdos físico. Entrega en 4-6 días.</p>
+    </div>
+  </div>
+</section>
+
+  <section id="galeria">
+    <h2>Nuestra Galería</h2>
+    <p>Aquí puedes ver algunos de nuestros trabajos más recientes:</p>
+    <div class="galeria">
+      <img src="brandon.jpg" alt="Foto de sesión 1">
+      <img src="tiyen.jpg" alt="Foto de sesión 1">
+      <img src="brandon2.jpg" alt="Foto de sesión 1">
+      <img src="wicho.jpg" alt="Foto de sesión 1">
+      <img src="stevennose.jpg" alt="Foto de sesión 1">
+      <img src="bichos.jpg" alt="Foto de sesión 1">
+      <img src="camiysunovio.jpg" alt="Foto de sesión 1">
+      <img src="camilinda.jpg" alt="Foto de sesión 1">
+      <img src="paula.jpg" alt="Foto de sesión 1">
+    </div>
+  </section>
+
+  <div class="instagram" id="contacto">
+    <p>Síguenos en Instagram:</p>
+    <a href="https://www.instagram.com/flashback_productions1" target="_blank">@flashback_productions1</a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Flashbacks Studio - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
